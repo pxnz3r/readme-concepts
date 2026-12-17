@@ -1,0 +1,669 @@
+{
+ "login": "pxnz3r",
+ "since": "2022",
+ "followers": 10,
+ "repos": 84,
+ "stars": 14,
+ "contributions": 4611,
+ "weeks": [
+  [
+   22,
+   23,
+   21,
+   38,
+   28,
+   13,
+   16
+  ],
+  [
+   14,
+   8,
+   12,
+   13,
+   8,
+   4,
+   11
+  ],
+  [
+   1,
+   20,
+   7,
+   33,
+   4,
+   18,
+   9
+  ],
+  [
+   10,
+   27,
+   5,
+   4,
+   12,
+   3,
+   5
+  ],
+  [
+   13,
+   10,
+   10,
+   4,
+   12,
+   1,
+   0
+  ],
+  [
+   14,
+   12,
+   0,
+   8,
+   7,
+   3,
+   6
+  ],
+  [
+   7,
+   10,
+   30,
+   9,
+   3,
+   5,
+   35
+  ],
+  [
+   7,
+   25,
+   8,
+   3,
+   13,
+   4,
+   5
+  ],
+  [
+   20,
+   44,
+   10,
+   4,
+   7,
+   3,
+   0
+  ],
+  [
+   2,
+   13,
+   12,
+   8,
+   39,
+   16,
+   5
+  ],
+  [
+   6,
+   11,
+   33,
+   22,
+   32,
+   6,
+   14
+  ],
+  [
+   15,
+   37,
+   10,
+   26,
+   10,
+   19,
+   45
+  ],
+  [
+   85,
+   44,
+   2,
+   12,
+   21,
+   23,
+   23
+  ],
+  [
+   25,
+   26,
+   25,
+   22,
+   23,
+   27,
+   28
+  ],
+  [
+   2,
+   2,
+   5,
+   8,
+   0,
+   5,
+   80
+  ],
+  [
+   60,
+   9,
+   28,
+   13,
+   8,
+   5,
+   15
+  ],
+  [
+   87,
+   15,
+   82,
+   19,
+   14,
+   78,
+   47
+  ],
+  [
+   58,
+   3,
+   23,
+   73,
+   1,
+   36,
+   0
+  ],
+  [
+   15,
+   0,
+   0,
+   0,
+   43,
+   13,
+   24
+  ],
+  [
+   0,
+   0,
+   125,
+   35,
+   6,
+   6,
+   17
+  ],
+  [
+   14,
+   62,
+   0,
+   1,
+   47,
+   149,
+   37
+  ],
+  [
+   53,
+   1,
+   20,
+   19,
+   33,
+   1,
+   6
+  ],
+  [
+   5,
+   5,
+   5,
+   4,
+   4,
+   4,
+   4
+  ],
+  [
+   50,
+   4,
+   20,
+   16,
+   0,
+   0,
+   10
+  ],
+  [
+   5,
+   2,
+   28,
+   10,
+   6,
+   19,
+   5
+  ],
+  [
+   0,
+   2,
+   45,
+   3,
+   7
+  ]
+ ],
+ "lastPush": {
+  "name": "rag-pipeline",
+  "at": "2026-12-17T17:57:50Z"
+ },
+ "repoInfo": {
+  "rag-pipeline": {
+   "d": "Local, evidence-first RAG: one SQLite transaction for text, metadata, FTS5 and vectors. Cites exact source spans; Decimal-grounded numbers. PDFium/Docling parsing, per-machine profiles, HTTP server and MCP tools.",
+   "s": 0,
+   "l": "Python"
+  },
+  "casefile-game": {
+   "d": "First-person 3D HR casefile game for live team events: React Three Fiber office, event-sourced engine on a Cloudflare Worker + SQLite Durable Object.",
+   "s": 0,
+   "l": "TypeScript"
+  },
+  "px-stack": {
+   "d": "One private repo for how my coding agents work: global rules, px- skills and subagents for Claude Code, Codex and cloud sessions",
+   "s": 0,
+   "l": "JavaScript"
+  },
+  "x-mcp": {
+   "d": "X MCP: read, organize, and export your own X bookmarks. MCP server and CLI with local folders, tags, OG link cards, offline search, and a standalone viewer. No paid API.",
+   "s": 0,
+   "l": "JavaScript"
+  },
+  "flare-vids": {
+   "d": "",
+   "s": 0,
+   "l": "HTML"
+  },
+  "pxnz3r-portfolio": {
+   "d": "Experimental React portfolio with a falling-Icarus narrative, scroll-driven interactions, shader transitions, and responsive visual compositions.",
+   "s": 0,
+   "l": "TypeScript"
+  },
+  "custom-animation-engine": {
+   "d": "Deterministic WebGL word-mosaic film engine: scenes rendered frame by frame through render(t), exported to MP4, WebM, GIF, WebP and PNG",
+   "s": 0,
+   "l": "JavaScript"
+  },
+  "stars": {
+   "d": "A private, editorial browser for my GitHub stars: three views, star lists as filters, and search that finds the repo you half remember.",
+   "s": 0,
+   "l": "TypeScript"
+  },
+  "Predator": {
+   "d": "Predicts whether an online shopping session ends in a purchase, and explains which behaviours drive the prediction.",
+   "s": 0,
+   "l": "Jupyter Notebook"
+  },
+  "pxlab": {
+   "d": "Private shared engine for my AI and machine learning coursework projects.",
+   "s": 0,
+   "l": "Python"
+  },
+  "neural-nets": {
+   "d": "A basic neural network written in numpy: handwritten digit recognition and a hidden-neuron sweep on binary classification",
+   "s": 0,
+   "l": "Python"
+  },
+  "knn-lab": {
+   "d": "K-Nearest Neighbours on Iris flowers and fruit: how K and input scaling change the predictions, with an interactive Streamlit demo.",
+   "s": 0,
+   "l": "Python"
+  },
+  "regression-lab": {
+   "d": "Linear regression on house prices, student grades and next-day temperature: accuracy against baselines and which inputs drive each prediction, with a Streamlit demo.",
+   "s": 0,
+   "l": "Python"
+  },
+  "weather-classifier": {
+   "d": "Classifies the weather as sunny, cloudy or rainy from humidity, temperature and wind with a Decision Tree and Naive Bayes",
+   "s": 0,
+   "l": "Python"
+  },
+  "disease-risk": {
+   "d": "Heart disease risk from patient records with a Decision Tree and Naive Bayes, tested at other hospitals (educational, not clinical)",
+   "s": 0,
+   "l": "Python"
+  },
+  "spam-detector": {
+   "d": "Email spam detection with Naive Bayes on word frequencies (UCI Spambase), with a Streamlit demo that explains each verdict",
+   "s": 0,
+   "l": "Python"
+  },
+  "loan-approval": {
+   "d": "Predicts loan approval with a Decision Tree and shows the rules it learned, on the German Credit data, with a Streamlit demo.",
+   "s": 0,
+   "l": "Python"
+  },
+  "movie-recommender": {
+   "d": "Movie recommendations with user- and item-based KNN and K-Means taste groups on MovieLens, scored on hidden ratings",
+   "s": 0,
+   "l": "Python"
+  },
+  "student-clusters": {
+   "d": "Grouping students by attendance, study activity and assignment completion with hierarchical clustering and K-Means",
+   "s": 0,
+   "l": "Python"
+  },
+  "tictactoe-agent": {
+   "d": "A tic-tac-toe agent with game-tree search: minimax, alpha-beta pruning and a depth-limited heuristic evaluation",
+   "s": 0,
+   "l": "Python"
+  },
+  "pathfinding-lab": {
+   "d": "Search algorithms compared on mazes, the 8-puzzle, robot grids and a real city map: BFS, DFS, UCS, greedy best-first and A*",
+   "s": 0,
+   "l": "Python"
+  },
+  "customer-segments": {
+   "d": "Customer segmentation with K-Means on income, spending score and purchasing behaviour, with a marketing action for each segment",
+   "s": 0,
+   "l": "Python"
+  },
+  "stalker": {
+   "d": "",
+   "s": 0,
+   "l": "Python"
+  },
+  "codrops-synthesis": {
+   "d": "Every Codrops article since 2009 as full-text Markdown, and the workshop where its techniques become agent skills.",
+   "s": 0,
+   "l": "Python"
+  },
+  "svg-to-3d": {
+   "d": "",
+   "s": 0,
+   "l": "TypeScript"
+  },
+  "video-speed-controller-extension": {
+   "d": "Lightweight Video Speed Controller clone: speed and skip controls for any HTML5 video, including iframe players",
+   "s": 0,
+   "l": "JavaScript"
+  },
+  "savewarp": {
+   "d": "Game-aware save sync between your PC, Steam Deck, Android and iPhone. No account: pair by QR code over Wi-Fi, Google Drive optional.",
+   "s": 0,
+   "l": "Go"
+  },
+  "E2EE-msg-app": {
+   "d": "Kaos: browser-first, one-to-one end-to-end encrypted messenger. Rust (Axum, PostgreSQL, Redis) backend that only sees ciphertext; Matrix Olm crypto in browser workers.",
+   "s": 0,
+   "l": "TypeScript"
+  },
+  "Smooth-Components": {
+   "d": "My personal components collections",
+   "s": 0,
+   "l": "TypeScript"
+  },
+  "chatgpt-empire": {
+   "d": "Local MCP server that gives ChatGPT controlled access to your workspaces, Git, a paired Chrome, Windows desktop control and learned workflows, with durable runs, mutation fences and immutable releases.",
+   "s": 0,
+   "l": "JavaScript"
+  },
+  "messenger-clone": {
+   "d": "Self-hosted multi-tenant customer-service inbox: realtime agent inbox, customer portal and embeddable chat widget. Bun, Hono, Drizzle, Postgres RLS, React 19, Preact.",
+   "s": 0,
+   "l": "TypeScript"
+  },
+  "solana-tx-simulator": {
+   "d": "Terminal simulator of Solana transactions: wallets, a fee-ordered mempool, slots and confirmations. Hand-built data structures in C++.",
+   "s": 0,
+   "l": "C++"
+  },
+  "behance-downloader-extension": {
+   "d": "Pick images from any Behance project and save them in order, at full size. Chrome extension.",
+   "s": 1,
+   "l": "JavaScript"
+  },
+  "git-search-dorker": {
+   "d": "Turn plain-English sentences into precise GitHub search queries. Rule-based and offline, no API key, and every filter explained.",
+   "s": 0,
+   "l": "TypeScript"
+  },
+  "Nilesoft-Shell-GUI": {
+   "d": "Visual Streamlit GUI for editing Nilesoft Shell context menu config (.nss) files. No manual editing required.",
+   "s": 9,
+   "l": "Python"
+  },
+  "oryzae-writing-environment": {
+   "d": "A Japanese essay-reading interface with an animated mycelium (菌糸体) visual effect. SVG hyphae paths grow from a question capsule to connect with highlighted spore words — a visual metaphor for the fermentation of thought.",
+   "s": 0,
+   "l": "TypeScript"
+  },
+  "flowerr-project": {
+   "d": "A web-based generative art installation that procedurally grows stems and flowers in a watercolor painting style. Built with React, TypeScript, Canvas API.",
+   "s": 1,
+   "l": "TypeScript"
+  },
+  "Frosted-Glass": {
+   "d": "A premium, minimalist desktop suite for Rainmeter with luxury glassmorphism effects.",
+   "s": 3,
+   "l": "Pascal"
+  },
+  "Feasability-Analysis-slides": {
+   "d": "Feasibility analysis presentation slides for Anthropic vs rivals",
+   "s": 0,
+   "l": "TypeScript"
+  },
+  "3d-globe": {
+   "d": "Interactive 3D WebGL Earth with topographic displacement, atmospheric glow, and real-time solar shadow casting",
+   "s": 0,
+   "l": "TypeScript"
+  },
+  "sonar": {
+   "d": "",
+   "s": 0,
+   "l": "JavaScript"
+  },
+  "Shoal": {
+   "d": "",
+   "s": 0,
+   "l": "TypeScript"
+  },
+  "inactive-customers-extension": {
+   "d": "Facebook Page inbox extension for finding inactive conversations and exporting results.",
+   "s": 0,
+   "l": "JavaScript"
+  },
+  "windows-notch": {
+   "d": "Windows notch app experiment with embedded browser and four-edge docking.",
+   "s": 0,
+   "l": "C#"
+  },
+  "My-Ai-settings": {
+   "d": "",
+   "s": 0,
+   "l": "JavaScript"
+  },
+  "Buoy": {
+   "d": "",
+   "s": 0,
+   "l": "TypeScript"
+  },
+  "component-isolator-extension": {
+   "d": "",
+   "s": 0,
+   "l": "JavaScript"
+  },
+  "pharmacy-management-system": {
+   "d": "Aether Pharmacy Management System: SQL Server DBMS project with Express API and React dashboard",
+   "s": 0,
+   "l": "TypeScript"
+  },
+  "UI-RAG": {
+   "d": "Deterministic retrieval and constrained assembly engine for validated generated UI projects",
+   "s": 0,
+   "l": "TypeScript"
+  },
+  "Strategy-Builder-Suite": {
+   "d": "",
+   "s": 0,
+   "l": "Python"
+  },
+  "my-agency-site": {
+   "d": "A highly performant, accessible, and SEO-friendly creative agency website built with SvelteKit.",
+   "s": 0,
+   "l": "Svelte"
+  },
+  "workflow-to-automation": {
+   "d": "pipeline to turn workflows and work into reusable plugins and skills and pipelines etc",
+   "s": 0,
+   "l": ""
+  },
+  "Second-Brain": {
+   "d": "Repo for my second brain made w google ai studio",
+   "s": 0,
+   "l": "TypeScript"
+  },
+  "Nighthunter-bot": {
+   "d": "",
+   "s": 0,
+   "l": "Python"
+  },
+  "discord-archiver": {
+   "d": "Discord channel scraper and archival viewer with offline PWA support",
+   "s": 0,
+   "l": "JavaScript"
+  },
+  "Meetly-app": {
+   "d": "",
+   "s": 0,
+   "l": "TypeScript"
+  },
+  "war-sim": {
+   "d": "",
+   "s": 0,
+   "l": "Python"
+  },
+  "empire-remote-live-mswcnxid": {
+   "d": "Disposable ChatGPT Empire remote execution live canary",
+   "s": 0,
+   "l": ""
+  },
+  "empire-remote-live-mswcd9di": {
+   "d": "Disposable ChatGPT Empire remote execution live canary",
+   "s": 0,
+   "l": ""
+  },
+  "empire-remote-live-mswc7ai9": {
+   "d": "Disposable ChatGPT Empire remote execution live canary",
+   "s": 0,
+   "l": ""
+  },
+  "empire-remote-live-mswc0v7x": {
+   "d": "Disposable ChatGPT Empire remote execution live canary",
+   "s": 0,
+   "l": ""
+  },
+  "empire-remote-live-mswbbuu6": {
+   "d": "Disposable ChatGPT Empire remote execution live canary",
+   "s": 0,
+   "l": ""
+  },
+  "empire-remote-live-mswb8lcl": {
+   "d": "Disposable ChatGPT Empire remote execution live canary",
+   "s": 0,
+   "l": ""
+  },
+  "gradient-stash": {
+   "d": "my gradient builder",
+   "s": 0,
+   "l": "TypeScript"
+  },
+  "Rmsha-Zb-Portfolio": {
+   "d": "Interactive portfolio for Remsha Zaib, a US-based fashion designer and illustrator.",
+   "s": 0,
+   "l": "TypeScript"
+  },
+  "my-dev-portfolio": {
+   "d": "",
+   "s": 0,
+   "l": "TypeScript"
+  },
+  "music-player": {
+   "d": "A React + TypeScript music player with a real-time audio visualizer, 10-band equalizer, and queue management",
+   "s": 0,
+   "l": "TypeScript"
+  },
+  "system-editorial-art": {
+   "d": "Brutalist interactive art piece exploring the disintegration of form in digital spaces — halftone Canvas rendering with mouse-reactive distortion. Live: pxnz3r.github.io/system-editorial-art",
+   "s": 0,
+   "l": "JavaScript"
+  },
+  "discord-audio-bot": {
+   "d": "Discord bot that joins voice channels and records audio from speaking participants via slash commands. Docs include setup guide and architecture overview.",
+   "s": 0,
+   "l": "JavaScript"
+  },
+  "mangayomi-extensions": {
+   "d": "JavaScript extensions for the Mangayomi app — scrapers for manga, anime, and comics with Android-safe JS validation",
+   "s": 0,
+   "l": "JavaScript"
+  },
+  "Bahria-Extension": {
+   "d": "Chrome extension for Bahria University students — tracks LMS assignments, monitors CMS attendance, and sends desktop notifications before deadlines.",
+   "s": 0,
+   "l": "JavaScript"
+  },
+  "Survey-Skip-SCript": {
+   "d": "",
+   "s": 0,
+   "l": "JavaScript"
+  },
+  "ui-library-personal": {
+   "d": "GlassUI — A glassmorphism-themed UI component library browser with search, filtering, and component preview features",
+   "s": 0,
+   "l": "JavaScript"
+  },
+  "ui-forge-v2": {
+   "d": "",
+   "s": 0,
+   "l": ""
+  },
+  "messaging-ui-mtp": {
+   "d": "Imported from zip",
+   "s": 0,
+   "l": "TypeScript"
+  },
+  "meetly-landing-page": {
+   "d": "",
+   "s": 0,
+   "l": "TypeScript"
+  },
+  "skill-graph": {
+   "d": "",
+   "s": 0,
+   "l": "Python"
+  },
+  "glassui-library": {
+   "d": "",
+   "s": 0,
+   "l": "JavaScript"
+  },
+  "Website-Template": {
+   "d": "A modern, responsive, and beautifully designed Website Template. Note: This repository is completely private and proprietary.",
+   "s": 0,
+   "l": "TypeScript"
+  },
+  "image-canvas": {
+   "d": "",
+   "s": 0,
+   "l": "TypeScript"
+  },
+  "meetly-ui": {
+   "d": "",
+   "s": 0,
+   "l": "TypeScript"
+  },
+  "test1": {
+   "d": "",
+   "s": 0,
+   "l": "TypeScript"
+  },
+  "entropy-pt-1": {
+   "d": "entropy rep for making complex shapes n shit",
+   "s": 0,
+   "l": "TypeScript"
+  },
+  "BackQuantIndicators": {
+   "d": "Collection of all backquant indicators",
+   "s": 0,
+   "l": ""
+  }
+ },
+ "updated": "2026-12-17"
+}
