@@ -5,6 +5,7 @@ Profile README experiments for [pxnz3r](https://github.com/pxnz3r). Every concep
 | # | Concept | Preview |
 |---|---|---|
 | 01 | [love for you](concepts/01-love-for-you) | [recording](concepts/01-love-for-you/preview.mp4) |
+| 02 | [helix](concepts/02-helix) | [recording](concepts/02-helix/preview.mp4) |
 
 ## 01 · love for you
 
@@ -22,4 +23,12 @@ GITHUB_TOKEN=$(gh auth token) node scripts/fetch-stats.mjs   # real stats -> dat
 node scripts/build.mjs                                       # SVGs -> assets/
 ```
 
-To use it as a profile README, copy the folder into a repo named after your username and move `workflow/refresh.yml` to `.github/workflows/`.
+## 02 · helix
+
+[![helix](concepts/02-helix/helix.svg)](concepts/02-helix/preview.mp4)
+
+A ribbon of words about what pxnz3r builds, wound around a spinning helix: condensed caps, colour blocks on some words, the back side mirrored and dimmed. It builds in from the top, spins three turns, drops out the bottom, then the name lands letter by letter on colour blocks that peel away. It plays once and stays on the name. The spin costs one vertical slide, because rotating a helix about its axis looks the same as moving it along that axis. Build: `node concepts/02-helix/build.mjs`.
+
+---
+
+To use concept 01 as a profile README, copy the folder into a repo named after your username and move `workflow/refresh.yml` to `.github/workflows/`.
